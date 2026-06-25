@@ -1,0 +1,37 @@
+# Android / Gradle
+.gradle/
+.gradle-local/
+.kotlin/
+build/
+*/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.idsig
+
+# Android Studio
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local secrets and API keys
+android-app/app/google-services.json
+backend/serviceAccountKey.json
+backend/mapsApiKey.json
+backend/mapsApiKey.local.json
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
